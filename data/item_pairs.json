@@ -1,0 +1,12 @@
+[
+  {
+    "item1": "Laptop",
+    "item2": "Mouse",
+    "support": 0.75
+  },
+  {
+    "item1": "Phone",
+    "item2": "Charger",
+    "support": 0.60
+  }
+]
